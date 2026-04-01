@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_base">#040913</color>
+    <color name="bg_top">#0B1830</color>
+    <color name="surface_panel">#B30A1221</color>
+    <color name="surface_high">#E6111C2D</color>
+    <color name="primary_cyan">#16E0FF</color>
+    <color name="primary_lime">#00FFA6</color>
+    <color name="accent_pink">#FF4DD8</color>
+    <color name="text_primary">#F2FBFF</color>
+    <color name="text_secondary">#A8C4D8</color>
+    <color name="outline_tint">#33D7F7FF</color>
+    <color name="ic_launcher_background">#050B15</color>
+</resources>
+

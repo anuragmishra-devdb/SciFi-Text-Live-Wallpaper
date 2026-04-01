@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SciFi Text Live Wallpaper</string>
+    <string name="wallpaper_description">Animated sci-fi live wallpaper with glowing futuristic text.</string>
+    <string name="console_label">Signal Design Console</string>
+    <string name="console_subtitle">Craft a neon transmission, preview the effect instantly, and send it straight to the live wallpaper picker.</string>
+    <string name="live_preview">Live Preview</string>
+    <string name="live_preview_subtitle">Preview uses the same renderer and animation engine as the wallpaper service.</string>
+    <string name="signal_payload">Text Payload</string>
+    <string name="input_hint">Enter your custom sci-fi text</string>
+    <string name="preset_hint">Saved presets</string>
+    <string name="visual_matrix">Visual Matrix</string>
+    <string name="text_color_label">Text color</string>
+    <string name="background_label">Background gradient</string>
+    <string name="animation_label">Animation style</string>
+    <string name="font_label">Font style</string>
+    <string name="matrix_rain">Matrix rain overlay</string>
+    <string name="particle_field">Particle field background</string>
+    <string name="preview_action">Preview</string>
+    <string name="random_action">Random Signal</string>
+    <string name="save_preset_action">Save Preset</string>
+    <string name="set_wallpaper_action">Set as Live Wallpaper</string>
+</resources>
+
